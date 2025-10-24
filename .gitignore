@@ -1,0 +1,15 @@
+# Root-level ignores
+.env
+.DS_Store
+.vscode/
+
+# Frontend (Vite)
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.env
+
+# Backend (Node.js/Express)
+Backend/node_modules/
+Backend/.env
+Backend/logs/
+Backend/*.log
